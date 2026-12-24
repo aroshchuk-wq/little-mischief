@@ -18,6 +18,6 @@
 
 Нужны Node.js 22.12+ и npm. Для локального запуска выполни `npm ci`, затем `npm run dev`. Открой адрес Vite. Для проверки логики открой `/tests.html` на том же сервере. Тесты прокручивают игровое время с шагом 1/60 секунды.
 
-Команда `npm run build` проверяет TypeScript и создаёт статическую сборку в dist. Для просмотра сборки выполни `npm run preview`. GitHub Actions собирает main и публикует dist через actions/deploy-pages. В настройках Pages выбери GitHub Actions.
+Команда `npm run build` проверяет TypeScript и создаёт статическую сборку в dist. Для просмотра сборки выполни `npm run preview`. GitHub Actions собирает main и сохраняет dist в артефакте little-mischief. GitHub Pages публикует корень ветки gh-pages. Чтобы обновить сайт, перенеси содержимое артефакта в эту ветку с файлом .nojekyll и отправь коммит на GitHub.
 
 Игра использует Phaser 3 и Canvas. Данные уровня лежат в src/data, иллюстрации и эффекты ImageGen и Sound — в public. Для игры на телефоне поверни экран горизонтально.
